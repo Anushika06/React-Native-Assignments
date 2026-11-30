@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "CampusStore",
+    "slug": "campusstore-mobile",
+    "version": "1.0.0",
+    "scheme": "campusstore",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": ["expo-router"],
+    "experiments": { "typedRoutes": true }
+  }
+}
