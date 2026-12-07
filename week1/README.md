@@ -1,4 +1,4 @@
-# CampusStore
+# CampusStore Week-1
 
 CampusStore is a mobile app for browsing campus essentials: stationery, late-night snacks, study gear, bottles and hostel-room items. It is a browsing app only. There is no login, cart, checkout or backend. All data comes from local TypeScript arrays.
 
@@ -106,12 +106,17 @@ The component props are typed too:
 
 ## Screenshots
 
-Add your screenshots to a `screenshots/` folder and link them here:
+| Home | Search Preview | Category Grid |
+|---|---|---|
+| ![Home](screenshots/home.png) | ![Search Preview](screenshots/search-preview.png) | ![Category](screenshots/category.png) |
 
-```md
-![Home](screenshots/home.png)
-![Category](screenshots/category.png)
-```
+| ADD Alert | Empty Category | Category Not Found |
+|---|---|---|
+| ![ADD Alert](screenshots/add-alert.png) | ![Empty Category](screenshots/empty-category.png) | ![Category Not Found](screenshots/not-found.png) |
+
+| Explore Tab |
+|---|
+| ![Explore](screenshots/explore.png) |
 
 ## Milestone summary
 
@@ -120,14 +125,3 @@ Add your screenshots to a `screenshots/` folder and link them here:
 - **A3:** root Stack plus Tabs, a dynamic `category/[id]` route, `useLocalSearchParams`, `find`, and `?.` / `??` fallbacks.
 - **A4:** a typed `Product` data file linked by `categoryId`, a `filter` by category, a reusable `ProductCard` and the ADD placeholder alert.
 - **A5:** a two-column `FlatList` with `keyExtractor`, `columnWrapperStyle`, a header showing the item count, and separate empty and not-found states.
-
-## Git milestones
-
-```bash
-git init
-git add .
-git commit -m "CampusStore: assignment 5"
-git tag assignment-5
-git remote add origin <your-repo-url>
-git push -u origin main --tags
-```
